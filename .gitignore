@@ -1,0 +1,23 @@
+.postman/
+.vscode/
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+backend/.env
+frontend/.env
+
+dist/
+build/
+backup/
+
+*.log
+
+# IDE session files
+.kiro/
+
+# Diagnostic script (contains DB inspection logic)
+backend/scripts/diagnose.js
+
+# Nested duplicate folder — not part of the project
+OICT_Techstore/
