@@ -5,7 +5,7 @@
    ============================================ */
 
 .info-page {
-  background: var(--background);
+  background: var(--bg);
   min-height: 70vh;
   padding: 48px 20px 80px;
 }
@@ -115,20 +115,20 @@
   background: var(--primary);
   color: #fff;
   border: none;
-  border-radius: var(--btn-radius);
-  font-size: 15px;
+  border-radius: var(--r-sm, 6px);
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
   margin-top: 8px;
   transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
-  box-shadow: 0 2px 8px rgba(37,99,235,.25);
+  box-shadow: 0 2px 8px rgba(37, 99, 235, .25);
   text-decoration: none;
 }
 
 .info-btn:hover {
   background: var(--primary-dark);
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(37,99,235,.35);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, .35);
 }
 
 /* Contact page */
@@ -142,7 +142,7 @@
 .contact-card {
   background: var(--white);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--r-lg, 16px);
   padding: 28px 20px;
   text-align: center;
   box-shadow: var(--shadow-sm);
@@ -178,7 +178,7 @@
   gap: 16px;
   background: var(--white);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border-radius: var(--r-lg, 16px);
   padding: 28px;
   box-shadow: var(--shadow-sm);
 }
@@ -287,14 +287,33 @@
 
 /* Responsive */
 @media (max-width: 700px) {
-  .info-page { padding: 32px 16px 60px; }
-  .info-page h1 { font-size: 26px; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .form-row { grid-template-columns: 1fr; }
-  .contact-form { padding: 20px 16px; }
+  .info-page {
+    padding: 32px 16px 60px;
+  }
+
+  .info-page h1 {
+    font-size: 26px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 20px 16px;
+  }
 }
 
 @media (max-width: 480px) {
-  .info-page { padding: 24px 14px 48px; }
-  .info-section h2 { font-size: 16px; }
+  .info-page {
+    padding: 24px 14px 48px;
+  }
+
+  .info-section h2 {
+    font-size: 16px;
+  }
 }
