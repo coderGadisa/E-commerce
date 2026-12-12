@@ -1,90 +1,111 @@
 :root {
   /* ── Primary ── */
-  --primary:        #2563EB;
-  --primary-dark:   #1D4ED8;
-  --primary-light:  #EFF6FF;
+  --primary: #1A56DB;
+  --primary-dark: #1240A8;
+  --primary-light: #EBF5FF;
   --primary-border: #BFDBFE;
 
   /* ── Navy ── */
-  --navy:       #111827;
+  --navy: #111827;
   --navy-light: #1F2937;
 
   /* ── Accent / Orange (discount badges, Place Order) ── */
-  --accent:      #F97316;
-  --accent-dark: #EA6C00;
+  --accent: #FF5A1F;
+  --accent-dark: #E04000;
 
   /* ── Feedback ── */
-  --success:    #16A34A;
-  --success-bg: #DCFCE7;
-  --danger:     #DC2626;
-  --danger-bg:  #FEE2E2;
-  --warning:    #F59E0B;
-  --warning-bg: #FEF3C7;
+  --success: #057A55;
+  --success-bg: #DEFCE8;
+  --danger: #E02424;
+  --danger-bg: #FDE8E8;
+  --warning: #C27803;
+  --warning-bg: #FDF6B2;
 
   /* ── Surfaces ── */
-  --background:    #F8FAFC;
-  --bg:            #F8FAFC;      /* alias */
-  --surface:       #FFFFFF;
-  --white:         #FFFFFF;
-  --card:          #FFFFFF;
+  --background: #F3F4F6;
+  --bg: #F3F4F6;
+  /* alias */
+  --surface: #FFFFFF;
+  --white: #FFFFFF;
+  --card: #FFFFFF;
   --surface-muted: #F1F5F9;
-  --muted:         #F1F5F9;      /* alias */
+  --muted: #F1F5F9;
+  /* alias */
 
   /* ── Text ── */
-  --text:           #111827;
-  --text-primary:   #111827;
-  --text-2:         #374151;
-  --text-secondary: #374151;     /* alias */
-  --text-3:         #6B7280;
-  --text-light:     #6B7280;     /* alias */
-  --text-4:         #9CA3AF;
-  --text-muted:     #9CA3AF;     /* alias */
+  --text: #111827;
+  --text-primary: #111827;
+  --text-2: #374151;
+  --text-secondary: #374151;
+  /* alias */
+  --text-3: #6B7280;
+  --text-light: #6B7280;
+  /* alias */
+  --text-4: #9CA3AF;
+  --text-muted: #9CA3AF;
+  /* alias */
 
   /* ── Border ── */
-  --border:      #E5E7EB;
-  --border-2:    #D1D5DB;
-  --border-dark: #D1D5DB;        /* alias */
+  --border: #E5E7EB;
+  --border-2: #D1D5DB;
+  --border-dark: #D1D5DB;
+  /* alias */
 
   /* ── Shadows ── */
-  --sh-xs:    0 1px 2px rgba(0,0,0,.05);
-  --sh-sm:    0 1px 3px rgba(0,0,0,.10), 0 1px 2px rgba(0,0,0,.06);
-  --sh:       0 4px 6px rgba(0,0,0,.07), 0 2px 4px rgba(0,0,0,.05);
-  --sh-md:    0 10px 15px rgba(0,0,0,.10), 0 4px 6px rgba(0,0,0,.05);
-  --sh-lg:    0 20px 25px rgba(0,0,0,.10), 0 8px 10px rgba(0,0,0,.04);
+  --sh-xs: 0 1px 2px rgba(0, 0, 0, .05);
+  --sh-sm: 0 1px 3px rgba(0, 0, 0, .10), 0 1px 2px rgba(0, 0, 0, .06);
+  --sh: 0 4px 6px rgba(0, 0, 0, .07), 0 2px 4px rgba(0, 0, 0, .05);
+  --sh-md: 0 10px 15px rgba(0, 0, 0, .10), 0 4px 6px rgba(0, 0, 0, .05);
+  --sh-lg: 0 20px 25px rgba(0, 0, 0, .10), 0 8px 10px rgba(0, 0, 0, .04);
 
   /* Legacy shadow aliases used by existing CSS files */
-  --shadow-sm: 0 1px 3px rgba(15,23,42,.06), 0 1px 2px rgba(15,23,42,.04);
-  --shadow:    0 4px 16px rgba(15,23,42,.08), 0 2px 4px rgba(15,23,42,.04);
-  --shadow-lg: 0 10px 32px rgba(15,23,42,.12), 0 4px 8px rgba(15,23,42,.06);
-  --shadow-xl: 0 20px 50px rgba(15,23,42,.16);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, .06), 0 1px 2px rgba(15, 23, 42, .04);
+  --shadow: 0 4px 16px rgba(15, 23, 42, .08), 0 2px 4px rgba(15, 23, 42, .04);
+  --shadow-lg: 0 10px 32px rgba(15, 23, 42, .12), 0 4px 8px rgba(15, 23, 42, .06);
+  --shadow-xl: 0 20px 50px rgba(15, 23, 42, .16);
+
+  /* New shadow token */
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .10), 0 4px 8px rgba(0, 0, 0, .04);
+
+  /* ── Gray scale ── */
+  --gray-50: #F9FAFB;
+  --gray-100: #F3F4F6;
+  --gray-200: #E5E7EB;
+  --gray-300: #D1D5DB;
+  --gray-400: #9CA3AF;
+  --gray-500: #6B7280;
+  --gray-700: #374151;
+  --gray-900: #111827;
 
   /* ── Shape ── */
-  --r-xs:    4px;
-  --r-sm:    6px;
-  --r:       8px;
-  --r-md:    10px;
-  --r-lg:    12px;
-  --r-xl:    16px;
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 10px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
 
   /* Legacy radius aliases */
-  --radius:    10px;
-  --radius-sm:  6px;
+  --radius: 10px;
+  --radius-sm: 6px;
   --radius-lg: 14px;
   --radius-xl: 18px;
 
   /* ── Button ── */
-  --btn-height:    46px;
+  --btn-height: 46px;
   --btn-height-lg: 52px;
-  --btn-font:      15px;
-  --btn-radius:     9px;
+  --btn-font: 15px;
+  --btn-radius: 9px;
 
   /* ── Layout ── */
-  --maxw:         1280px;
-  --container:    1280px;        /* alias */
-  --px:            24px;
-  --container-px:  24px;         /* alias */
+  --maxw: 1280px;
+  --container: 1280px;
+  /* alias */
+  --px: 24px;
+  --container-px: 24px;
+  /* alias */
 
   /* ── Font ── */
   --font: Inter, system-ui, -apple-system, BlinkMacSystemFont,
-          "Segoe UI", Roboto, Arial, sans-serif;
+    "Segoe UI", Roboto, Arial, sans-serif;
 }

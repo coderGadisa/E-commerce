@@ -7,10 +7,10 @@
    ========================================================= */
 
 :root {
-  --primary: #2563eb;
-  --primary-dark: #1d4ed8;
+  --primary: #1A56DB;
+  --primary-dark: #1240A8;
   --primary-hover: #1e40af;
-  --primary-light: #eff6ff;
+  --primary-light: #EBF5FF;
   --primary-border: rgba(37, 99, 235, 0.18);
 
   --success: #16a34a;
@@ -1024,6 +1024,7 @@
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   .header *,
   .nav * {
     transition: none !important;
@@ -1047,4 +1048,7 @@
   transition: color 0.15s;
   padding: 0 8px;
 }
-.search-img-btn:hover { color: var(--primary, #2563eb); }
+
+.search-img-btn:hover {
+  color: var(--primary, #2563eb);
+}
