@@ -1,0 +1,30 @@
+{
+  "id": "FEAT-003",
+  "type": "feat",
+  "description": "Redesign ProductCard CSS, Products page CSS, and Product detail page CSS. Groups 4, 5, and 6 from the plan. Independent of FEAT-002 (can be implemented in parallel conceptually, but executes sequentially). Depends on FEAT-001 tokens.",
+  "status": "completed",
+  "steps": [
+    "Open src/styles/productcard.css. Change .product-card:hover box-shadow to var(--shadow-md), border-color to var(--primary-light), transform to translateY(-4px).",
+    "In productcard.css, change .discount-badge background from var(--danger) to var(--accent, #FF5A1F). Increase .discount-badge padding to 4px 9px and font-size to 11px. This makes discount badges orange instead of red, distinguishing them from the out-of-stock badge.",
+    "In productcard.css, increase .cart-btn height to 38px, add letter-spacing: 0.2px. Change disabled state background to var(--gray-200), color to var(--text-muted). Change .wishlist-btn:hover color to var(--danger, #E02424). Update .stock-badge--out background to var(--danger-bg) color to #991B1B; update .stock-badge--low background to var(--warning-bg) color to var(--warning).",
+    "Open src/styles/Products.css. Add background: var(--bg, #F3F4F6) to .products-page. Update .products-header h1 color to var(--gray-900, #111827).",
+    "In Products.css, wrap the toolbar in a card: add to .products-toolbar — background: var(--surface, #FFFFFF); border-radius: var(--r-md, 12px); padding: 14px 18px; border: 1px solid var(--border). Remove border-bottom from .products-toolbar (the card border replaces it). Change .category-filter button border-radius from 999px to var(--r-sm, 6px). Add appearance: none to .sort-select and change its border-radius to var(--r-sm, 6px). Change .products-grid gap from 18px to 20px. Add background: var(--surface); border-radius: var(--r-md); border: 1px solid var(--border) to .products-message.",
+    "Open src/styles/productpage.css. Change .product-page-wrapper padding to 36px var(--container-px) 72px. Add background: var(--bg) to .product-page-wrapper. Add to .product-breadcrumb: background: var(--surface); padding: 10px 16px; border-radius: var(--r-sm); border: 1px solid var(--border). Change .product-breadcrumb margin-bottom to 24px.",
+    "In productpage.css, change .product-right padding from 32px to 36px. Change box-shadow from var(--shadow-sm) to var(--shadow). Change border-radius from var(--radius-xl) to var(--r-lg, 16px). Change .product-right h1 font-size to 26px. Change .new-price font-size to 34px. Change .discount background to var(--danger-bg) and color to var(--danger). Change .meta-label min-width to 110px. Change .quantity-box border-radius to var(--r-sm, 6px). Add letter-spacing: 0.2px to .cart-button.",
+    "In productpage.css, add to .description: background: var(--gray-50, #F9FAFB); padding: 20px; border-radius: var(--r); border: 1px solid var(--border). Change .description padding-top to 0 (the padding property now covers all sides). Change .meta-low-stock color to var(--warning, #C27803)."
+  ],
+  "acceptance_criteria": [
+    "npm run build completes with zero errors",
+    "ProductCard discount badges are orange on /products page",
+    "Card hover shows shadow-md lift of 4px",
+    "Products page toolbar appears as a white card on gray background",
+    "Product detail page info panel has visible card shadow and 36px padding",
+    "Description section has light gray background box"
+  ],
+  "verification": [
+    "cd D:\\OneDrive\\Desktop\\OICT_Techstore\\frontend && npm run build",
+    "npm run dev — open /products (toolbar card, orange badges), click a product (detail panel depth, description box)"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

@@ -7,6 +7,7 @@
   max-width: var(--maxw);
   margin: 0 auto;
   padding: 36px var(--px) 72px;
+  background: var(--bg, #F3F4F6);
 }
 
 /* ============================================
@@ -27,7 +28,7 @@
 .products-header h1 {
   margin: 0;
 
-  color: var(--text);
+  color: var(--gray-900, #111827);
 
   font-size: 28px;
   font-weight: 800;
@@ -74,9 +75,11 @@
 
   margin-bottom: 28px;
 
-  padding-bottom: 18px;
+  padding: 14px 18px;
 
-  border-bottom: 1px solid var(--border);
+  background: var(--surface, #FFFFFF);
+  border-radius: var(--r-md, 12px);
+  border: 1px solid var(--border);
 
   flex-wrap: wrap;
 }
@@ -105,7 +108,7 @@
   color: var(--text-2);
 
   border: 1px solid var(--border-2);
-  border-radius: 999px;
+  border-radius: var(--r-sm, 6px);
 
   cursor: pointer;
 
@@ -156,11 +159,13 @@
 
   padding: 0 36px 0 13px;
 
+  appearance: none;
+
   background: #fff;
   color: var(--text);
 
   border: 1.5px solid var(--border-2);
-  border-radius: var(--r);
+  border-radius: var(--r-sm, 6px);
 
   cursor: pointer;
 
@@ -196,7 +201,7 @@
 
   grid-template-columns: repeat(4, 1fr);
 
-  gap: 18px;
+  gap: 20px;
 }
 
 /* ============================================
@@ -219,6 +224,10 @@
   text-align: center;
 
   color: var(--text-3);
+
+  background: var(--surface);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
 }
 
 .products-message h3 {
