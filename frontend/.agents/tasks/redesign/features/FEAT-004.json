@@ -1,0 +1,30 @@
+{
+  "id": "FEAT-004",
+  "type": "feat",
+  "description": "Redesign Cart & Checkout CSS, Auth page CSS (login/register/auth), and Account pages CSS (orders, profile, wishlist, search). Groups 7, 8, and 9 from the plan. Depends on FEAT-001 tokens.",
+  "status": "completed",
+  "steps": [
+    "Open src/styles/cart.css. Change .cart-page background to var(--bg), padding to 40px var(--px, 24px). Change .cart-item border-radius to var(--r-lg, 16px). Change .cart-item box-shadow to var(--sh-sm). Change .cart-item:hover box-shadow to var(--sh-md). Replace .cart-product-name white-space/overflow/text-overflow with: display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden. Change .cart-summary border-radius to var(--r-lg, 16px). Change .checkout-btn border-radius to var(--r-sm, 6px); font-size to 15px. Change .summary-total strong color to var(--accent, #FF5A1F).",
+    "Open src/styles/checkout.css. Change .checkout-container margin to 40px auto 80px and add padding: 0 var(--container-px). Change .checkout-card border-radius to var(--r-lg, 16px). Change .section-title > span font-size to 15px and font-weight to 800. Update .place-order-btn: set width: 100%; margin-left: 0; border-radius: var(--r-sm, 6px); background: var(--accent, #FF5A1F); hover background: var(--accent-dark, #E04000); box-shadow: 0 3px 12px rgba(255,90,31,.30). Change .summary-total strong color to var(--accent, #FF5A1F). Change .checkout-summary border-radius to var(--r-lg, 16px).",
+    "Open src/styles/auth.css. Change .auth-page padding from 48px 16px 64px to 56px 16px 80px. Change .auth-card padding to 44px. Change .auth-card box-shadow to var(--shadow-md). Change .auth-brand-icon border-radius to var(--r-sm, 6px). Change .auth-field input/select/textarea border-radius to var(--r-sm, 6px). Change .auth-submit border-radius to var(--r-sm, 6px). Change .google-btn border-radius to var(--r-sm, 6px). No changes needed to login.css or register.css — they inherit from auth.css.",
+    "Open src/styles/orders.css. Add background: var(--bg) to .orders-page. Update badge colors: .order-processing → background: var(--primary-light), color: var(--primary-dark); .order-delivered → background: var(--success-bg), color: var(--success); .order-pending → background: var(--warning-bg), color: var(--warning); .order-cancelled → background: var(--danger-bg), color: var(--danger). Change .pay-now-btn background from #16A34A to var(--success) and hover background to #04613E.",
+    "Open src/styles/profile.css. Add background: var(--bg) to .profile-page. Replace all hardcoded #2563EB occurrences with var(--primary) and #1D4ED8 with var(--primary-dark) throughout the file (address book section has hardcoded colors). Change local .btn-primary border-radius from 20px to var(--r-sm, 6px) and height from 35px to 42px.",
+    "Open src/styles/wishlist.css. Add background: var(--bg) to .wishlist-page. Change .wishlist-item border-radius to var(--r-lg, 16px). Change .wishlist-view-btn border-radius to var(--r-sm, 6px). Change .wishlist-item-price color from var(--primary) to var(--accent, #FF5A1F). Change .wishlist-empty border-radius to var(--r-xl, 20px).",
+    "Open src/styles/searchpage.css. Add background: var(--bg) to .search-page. No other changes needed — variable references already pick up new values."
+  ],
+  "acceptance_criteria": [
+    "npm run build completes with zero errors",
+    "Cart page item cards show hover shadow; total amount is orange",
+    "Checkout place-order button is full-width and orange",
+    "Login and register cards have shadow-md depth and 44px padding",
+    "Orders page status badges show updated colors (green delivered, orange pending, red cancelled)",
+    "Wishlist prices are shown in orange",
+    "Profile page address book buttons use var(--primary) instead of hardcoded #2563EB"
+  ],
+  "verification": [
+    "cd D:\\OneDrive\\Desktop\\OICT_Techstore\\frontend && npm run build",
+    "npm run dev — open /cart (orange total, hover shadows), /checkout (full-width orange button), /login (card shadow), /orders (badge colors), /wishlist (orange prices)"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

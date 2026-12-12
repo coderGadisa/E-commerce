@@ -7,6 +7,7 @@
   max-width: var(--maxw);
   margin: 0 auto;
   padding: 36px var(--px) 72px;
+  background: var(--bg);
 }
 
 /* ============================================

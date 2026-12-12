@@ -11,7 +11,7 @@
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 48px 16px 64px;
+  padding: 56px 16px 80px;
 }
 
 .auth-card {
@@ -20,8 +20,8 @@
   background: #ffffff;
   border: 1px solid var(--border);
   border-radius: var(--r-lg, 16px);
-  padding: 40px;
-  box-shadow: var(--sh-md, 0 4px 18px rgba(15, 23, 42, 0.08));
+  padding: 44px;
+  box-shadow: var(--shadow-md);
 }
 
 .auth-card-wide {
@@ -43,7 +43,7 @@
 .auth-brand-icon {
   width: 34px;
   height: 34px;
-  border-radius: var(--r-sm, 8px);
+  border-radius: var(--r-sm, 6px);
   background: var(--primary);
   color: #ffffff;
   display: flex;
@@ -173,7 +173,7 @@
   color: var(--text);
 
   border: 1.5px solid var(--border-2);
-  border-radius: var(--r-sm, 8px);
+  border-radius: var(--r-sm, 6px);
 
   outline: none;
   font-family: var(--font);
@@ -324,7 +324,7 @@
   color: #ffffff;
 
   border: none;
-  border-radius: var(--r-sm, 8px);
+  border-radius: var(--r-sm, 6px);
 
   font-family: var(--font);
   font-size: 14px;
@@ -532,7 +532,7 @@
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 3px 10px rgba(37,99,235,.25);
+  box-shadow: 0 3px 10px rgba(37, 99, 235, .25);
   transition: background .18s, box-shadow .18s, transform .1s;
   text-decoration: none;
   padding: 0 20px;
@@ -541,11 +541,15 @@
 
 .auth-btn:hover:not(:disabled) {
   background: var(--primary-dark, #1D4ED8);
-  box-shadow: 0 5px 16px rgba(37,99,235,.32);
+  box-shadow: 0 5px 16px rgba(37, 99, 235, .32);
   transform: translateY(-1px);
 }
 
-.auth-btn:disabled { cursor: not-allowed; opacity: .65; transform: none; }
+.auth-btn:disabled {
+  cursor: not-allowed;
+  opacity: .65;
+  transform: none;
+}
 
 /* Auth logo (used in Forgot/Reset pages — simpler than .auth-brand) */
 .auth-logo {
@@ -574,7 +578,9 @@
   letter-spacing: -0.4px;
 }
 
-.auth-logo-text span { color: var(--primary, #2563EB); }
+.auth-logo-text span {
+  color: var(--primary, #2563EB);
+}
 
 /* Toggle password button (used in ResetPassword) */
 .auth-toggle-pwd {
@@ -591,7 +597,10 @@
   padding: 4px;
   transition: color .15s;
 }
-.auth-toggle-pwd:hover { color: var(--primary, #2563EB); }
+
+.auth-toggle-pwd:hover {
+  color: var(--primary, #2563EB);
+}
 
 /* Password hint line */
 .auth-pwd-hint {
@@ -606,12 +615,16 @@
   text-align: center;
   font-size: 14px;
 }
+
 .auth-switch a {
   color: var(--primary, #2563EB);
   font-weight: 700;
   text-decoration: none;
 }
-.auth-switch a:hover { text-decoration: underline; }
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
 
 /* Forgot password link inside login form label row */
 .auth-forgot-link {
@@ -620,7 +633,10 @@
   color: var(--primary, #2563EB);
   text-decoration: none;
 }
-.auth-forgot-link:hover { text-decoration: underline; }
+
+.auth-forgot-link:hover {
+  text-decoration: underline;
+}
 
 /* ── Google Sign-In Button ── */
 .google-btn {
@@ -634,7 +650,7 @@
   background: #fff;
   color: #374151;
   border: 1.5px solid #D1D5DB;
-  border-radius: var(--r-sm, 8px);
+  border-radius: var(--r-sm, 6px);
   font-family: var(--font);
   font-size: 14px;
   font-weight: 600;
@@ -647,5 +663,5 @@
 .google-btn:hover {
   background: #F9FAFB;
   border-color: #9CA3AF;
-  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
 }
