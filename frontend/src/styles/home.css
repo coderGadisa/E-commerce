@@ -1,4 +1,6 @@
-.home-page { width: 100%; }
+.home-page {
+  width: 100%;
+}
 
 /* ── Registration success banner ── */
 .home-success-banner {
@@ -7,9 +9,9 @@
   justify-content: center;
   gap: 12px;
   padding: 14px 20px;
-  background: #DCFCE7;
-  color: #166534;
-  border-bottom: 1px solid #86EFAC;
+  background: var(--success-bg);
+  color: var(--success);
+  border-bottom: 1px solid var(--success);
   font-size: 15px;
   font-weight: 600;
   text-align: center;
@@ -29,7 +31,9 @@
   transition: opacity .15s;
 }
 
-.home-success-close:hover { opacity: 1; }
+.home-success-close:hover {
+  opacity: 1;
+}
 
 /* Featured products section */
 .latest-products {
@@ -41,11 +45,13 @@
 .latest-products .section-title-block {
   margin-bottom: 18px;
 }
+
 .latest-products .section-title-block h2 {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 800;
   color: var(--text);
 }
+
 .latest-products .section-title-block a {
   font-size: 13px;
   color: var(--primary);
@@ -62,11 +68,41 @@
   gap: 14px;
 }
 
-@media (max-width: 1200px) { .featured-grid { grid-template-columns: repeat(5,1fr); } }
-@media (max-width: 1000px) { .featured-grid { grid-template-columns: repeat(4,1fr); } }
-@media (max-width: 768px)  { .featured-grid { grid-template-columns: repeat(3,1fr); gap:12px; } }
-@media (max-width: 560px)  { .featured-grid { grid-template-columns: repeat(2,1fr); gap:10px; } }
-@media (max-width: 360px)  { .featured-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1200px) {
+  .featured-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .featured-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 560px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* Legacy */
-.container { max-width:var(--maxw); margin:0 auto; padding:0 var(--px); }
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--px);
+}

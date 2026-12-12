@@ -63,7 +63,7 @@
   width: 100%;
   min-height: 34px;
 
-  background: var(--primary);
+  background: var(--navy, #111827);
   color: var(--white);
 
   display: flex;
@@ -493,9 +493,9 @@
 .nav {
   width: 100%;
 
-  background: var(--white);
+  background: var(--navy, #111827);
 
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid #1F2937;
 }
 
 
@@ -612,7 +612,7 @@
 
   padding: 0 15px;
 
-  color: var(--text-2);
+  color: rgba(255, 255, 255, .85);
 
   font-family: var(--font);
   font-size: 14px;
@@ -632,8 +632,8 @@
 
 
 .nav-links a:hover {
-  color: var(--primary);
-  background: var(--primary-light);
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, .08);
 }
 
 
@@ -642,7 +642,7 @@
 
   font-weight: 700;
 
-  border-bottom-color: var(--primary);
+  border-bottom-color: var(--accent, #FF5A1F);
 }
 
 
@@ -655,7 +655,7 @@
 
   padding: 3px 6px;
 
-  background: var(--danger);
+  background: var(--accent, #FF5A1F);
   color: var(--white);
 
   border-radius: 5px;

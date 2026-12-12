@@ -78,7 +78,7 @@ const Footer = () => {
             <ul className="footer-contact-list">
               <li className="footer-contact-item">
                 <span className="footer-contact-icon"><FaPhone /></span>
-                <span>Tel: 0902381111 | 0903439943</span>
+                <span>Tel: 0921117483</span>
               </li>
               <li className="footer-contact-item">
                 <span className="footer-contact-icon"><FaEnvelope /></span>
@@ -86,7 +86,7 @@ const Footer = () => {
               </li>
               <li className="footer-contact-item">
                 <span className="footer-contact-icon"><FaMapMarkerAlt /></span>
-                <span>Lebu, Addis Ababa, Ethiopia</span>
+                <span>Addis Ababa, Ethiopia</span>
               </li>
             </ul>
           </div>

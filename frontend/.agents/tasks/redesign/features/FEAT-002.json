@@ -1,0 +1,34 @@
+{
+  "id": "FEAT-002",
+  "type": "feat",
+  "description": "Redesign the Navbar (dark nav bar) and Footer (5-column dark theme, correct contact info), then polish the HeroBanner and home page CSS. Groups 2 and 3 from the plan. Depends on FEAT-001 (tokens must be updated first).",
+  "status": "completed",
+  "steps": [
+    "Open src/styles/navbar.css. Change .promo-bar background from var(--primary) to var(--navy, #111827) so the announcement bar is dark/navy not blue.",
+    "In navbar.css, change .nav background from var(--white) to var(--navy, #111827) and change .nav border-bottom to 1px solid #1F2937 — this makes the bottom navigation dark.",
+    "In navbar.css, change .nav-links a color to rgba(255,255,255,.85). Change .nav-links a hover background to rgba(255,255,255,.08) and color to #FFFFFF. Change .nav-links a.nav-active border-bottom-color to var(--accent, #FF5A1F).",
+    "In navbar.css, change .nav-link-badge background from var(--danger) to var(--accent, #FF5A1F) for the HOT badge.",
+    "Open src/components/layout/Footer.jsx (JSX only — no logic changes). Find the phone number '0902381111 | 0903439943' and replace it with '0921117483'. Find 'Lebu, Addis Ababa, Ethiopia' and replace with 'Addis Ababa, Ethiopia'. Keep all other JSX unchanged — social links, route links, translation keys, logo — all untouched.",
+    "Open src/styles/footer.css. Change footer-top padding to 64px var(--px) 48px. Change footer-grid gap to 48px. Add box-shadow: 0 4px 12px rgba(26,86,219,.30) to .footer-social a:hover. Add a .footer-bottom background: #0B1120 rule to slightly darken the copyright bar.",
+    "Open src/styles/herobanner.css. Change .hero-section background from #f8fafc to var(--gray-50, #F9FAFB). Add box-shadow: 2px 0 8px rgba(0,0,0,.04) to .hero-sidebar. Change .hero-sidebar-link hover border-left-color from var(--primary) to var(--accent, #FF5A1F).",
+    "In herobanner.css, update .hero-main background gradient to: linear-gradient(115deg, var(--primary-light) 0%, #dce9ff 48%, #cfe1ff 100%).",
+    "In herobanner.css, change .hero-text h1 font-size from 40px to 44px. Change .hero-cta-btn background to var(--accent, #FF5A1F) and hover background to var(--accent-dark, #E04000). Change .hero-cta-btn box-shadow to 0 4px 14px rgba(255,90,31,.30). Change .hero-off-badge background to var(--accent, #FF5A1F) and its box-shadow to 0 7px 18px rgba(255,90,31,.32).",
+    "In herobanner.css, increase .feature-icon size to 46px × 46px (from 42px) and .feature-icon flex-basis to 46px. Change .feature-text strong font-size to 14px and font-weight to 800. Add box-shadow: 0 2px 8px rgba(0,0,0,.04) to .features-strip.",
+    "Open src/styles/home.css. Change .home-success-banner background to var(--success-bg), color to var(--success), border-bottom to 1px solid var(--success). Change .latest-products .section-title-block h2 font-size to 22px."
+  ],
+  "acceptance_criteria": [
+    "npm run build completes with zero errors",
+    "The promo bar (top of every page) is dark/navy not blue",
+    "The bottom navigation bar is dark/navy with white/light text links",
+    "The HOT badge in nav is orange not red",
+    "Footer shows phone 0921117483 and address 'Addis Ababa, Ethiopia'",
+    "Hero CTA button and off-badge are orange",
+    "Hero title is visually larger (44px)"
+  ],
+  "verification": [
+    "cd D:\\OneDrive\\Desktop\\OICT_Techstore\\frontend && npm run build",
+    "npm run dev — navigate to homepage and confirm dark nav bar, orange hero CTA, correct footer contact info"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}
